@@ -11,6 +11,7 @@ export default function DashboardPage() {
       {/* Dashboard Content */}
       <div className="p-6">
         <ClusterDashboard />
+        <div>"hello"</div>
       </div>
     </div>
   )
