@@ -293,6 +293,9 @@ export default function HomePage() {
             </div>
           </div>
 
+
+          <div>JUST BEFORE THE FOOTER</div>
+
           {/* Bottom Bar */}
           <div className="border-t border-border pt-8">
             <div className="flex flex-col md:flex-row justify-between items-center">
