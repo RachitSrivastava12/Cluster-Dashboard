@@ -74,6 +74,7 @@ export default function HomePage() {
               Get the insights you need to make informed trading decisions on Solana
             </p>
           </div>
+          <div> "We detect clusters "</div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="border-border bg-card/50 backdrop-blur-sm hover:bg-accent/50 hover:border-primary/30 transition-all duration-300 group">
